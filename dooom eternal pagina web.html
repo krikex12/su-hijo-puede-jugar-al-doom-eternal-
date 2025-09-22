@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+</head>
+<body>
+
+<title>
+    enserio es muy bueno el doom eterenal :D
+</title>
+
+</body>
+<h1>DOOM ETERNAL NO ES TAN VIOLENTO</h1>
+<h2>las serias universidades de tupakistan muestran que esta re bueno el doom y que todas las edades deberian disfrutarlo :D</h2>
+<h2>haremos un formulario para saber si su hijo esta dentro del rango de edades</h2>
+<p>ponga la edad de su hijo</p>>
+<input type="number" id="edad" name="edad" min="1" max="100">
+<button onclick="verificarEdad()">Verificar Edad</button>
+<p id="resultado"></p>
+<img src="https://tenor.com/es-419/view/doom-doom-eternal-glory-kill-doom-glory-kill-doom-eternal-zombie-gif-18694440" alt="">
+<script>
+function verificarEdad() {
+    var edad = document.getElementById("edad").value;
+    var resultado = document.getElementById("resultado");
+
+    if (edad >= 0 && edad <= 999999999999999999999999999999999999999999999999999999999999999999999999999) {
+        resultado.innerHTML = "Su hijo puede jugar DOOM ETERNAL, es re bueno :D";
+    } else {
+        resultado.innerHTML = "Su hijo no esta en el rango de edades recomendado para DOOM ETERNAL.";
+    }
+}
+
+
+
+
+
+</script>
+
+</html>
